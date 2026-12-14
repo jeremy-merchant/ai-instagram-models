@@ -85,7 +85,7 @@
 
 기모노(V5)와 블랙 니트 원피스(V6) 영상은 Gemini가 실존 인물 관련 정책으로 생성을 거절해 만들지 못했다. 해당 날짜는 사진 I14, I19로 올린다.
 
-공개 URL은 `https://raw.githubusercontent.com/jeremy-merchant/ai-instagram-models/main/mio_threads_202612/<파일 경로>` 형식이다. 이미지는 `media_type=IMAGE&image_url=`, 영상은 `media_type=VIDEO&video_url=`, 캐러셀은 항목마다 `is_carousel_item=true` 컨테이너를 만든 뒤 `media_type=CAROUSEL&children=`로 묶는다. 영상 컨테이너는 status가 FINISHED가 된 뒤 publish한다.
+Threads API에 넘길 공개 URL은 `https://cdn.jsdelivr.net/gh/jeremy-merchant/ai-instagram-models@d132eb7/mio_threads_202612/<파일 경로>` 형식을 쓴다. jsDelivr는 영상을 video/mp4로 내려준다. raw.githubusercontent.com 주소는 영상을 application/octet-stream으로 내려주므로 영상 게시에는 쓰지 않는다. 이미지는 `media_type=IMAGE&image_url=`, 영상은 `media_type=VIDEO&video_url=`, 캐러셀은 항목마다 `is_carousel_item=true` 컨테이너를 만든 뒤 `media_type=CAROUSEL&children=`로 묶는다. 영상 컨테이너는 status가 FINISHED가 된 뒤 publish한다.
 
 ## 5. 미디어 캘린더 (KST)
 
