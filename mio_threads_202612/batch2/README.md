@@ -86,3 +86,21 @@
 | 102 | images/102_night_bus_window.jpg | front-camera selfie on a night bus leaning on the window, earphones in, black beanie, city lights reflections on the glass |
 | 103 | images/103_last_winter_snow_selfie.jpg | front-camera selfie catching snowflakes on her tongue on a residential street at night, cream knit scarf, playful |
 
+
+## 영상 2차 (V9~V17, 9개)
+
+2026-12-15 Gemini(llm.auth.01, team.cosraver 계정)로 사진을 영상화. 멈춘 프레임은 RIFE로 교체하고 2배 보간(48fps)한 뒤 아래쪽을 잘라 Gemini 표시를 빼고 1080×1920으로 맞췄다. 9개 모두 정지 구간 0, 오른쪽 아래 잔여 표시 없음 확인.
+
+| ID | 파일 | 원본 사진 |
+| --- | --- | --- |
+| V9 | videos_cropped/v9_pilates_mirror.mp4 | #36 필라테스 거울 |
+| V10 | videos_cropped/v10_red_knit_dress_mirror.mp4 | #43 빨간 니트 원피스 현관 거울 |
+| V11 | videos_cropped/v11_tteokbokki_stall.mp4 | #49 떡볶이 포장마차 |
+| V12 | videos_cropped/v12_gym_squat_rack.mp4 | #40 헬스장 스쿼트랙 거울 |
+| V13 | videos_cropped/v13_valentine_chocolate.mp4 | #59 발렌타인 초콜릿 |
+| V14 | videos_cropped/v14_snow_tongue.mp4 | #103 눈 받아먹기 |
+| V15 | videos_cropped/v15_ice_rink.mp4 | #54 야외 스케이트장 |
+| V16 | videos_cropped/v16_hanriver_ramyeon.mp4 | #75 한강 라면 |
+| V17 | videos_cropped/v17_myeongdong_cheese_skewer.mp4 | #88 명동 치즈 꼬치 |
+
+Gemini가 거절한 컷: #52 새틴 슬립 원피스("실존 인물 상황"), #79 한복, #96 노래방("공인 묘사"). 계정별 하루 영상 한도에 걸려 #30 새해 일출은 다음 날로 미룸. kiun.lee941 계정은 같은 사진을 "공인"으로 보고 거절함.
