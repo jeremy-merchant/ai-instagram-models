@@ -47,7 +47,7 @@
 
 ## 4. 미디어 에셋
 
-이미지는 세로 JPEG(941×1672 또는 1122×1402), 영상은 720×1280 MP4 10초(H.264/AAC)다. 레퍼런스 기반 컷(21~28)은 남의 사진을 합성하지 않고 구도·포즈·착장 종류만 참고해 새로 만들었다.
+이미지는 세로 JPEG(941×1672 또는 1122×1402), 영상은 720×1280 MP4 10초(H.264/AAC, 48fps)다. 영상은 Gemini 원본(24fps)에서 거의 안 움직이는 프레임만 RIFE v4.6 중간 프레임으로 바꾸고 전체를 2배 보간해 끊김을 줄였다(@aiastraxx가 공유한 디프리징 방식을 맥에서 rife-ncnn-vulkan과 FFmpeg로 재현). 오른쪽 아래 Gemini 표시는 그대로 두었다. 레퍼런스 기반 컷(21~28)은 남의 사진을 합성하지 않고 구도·포즈·착장 종류만 참고해 새로 만들었다.
 
 | ID | 파일 | 장면 |
 | --- | --- | --- |
@@ -85,7 +85,7 @@
 
 기모노(V5)와 블랙 니트 원피스(V6) 영상은 Gemini가 실존 인물 관련 정책으로 생성을 거절해 만들지 못했다. 해당 날짜는 사진 I14, I19로 올린다.
 
-Threads API에 넘길 공개 URL은 `https://cdn.jsdelivr.net/gh/jeremy-merchant/ai-instagram-models@d132eb7/mio_threads_202612/<파일 경로>` 형식을 쓴다. jsDelivr는 영상을 video/mp4로 내려준다. raw.githubusercontent.com 주소는 영상을 application/octet-stream으로 내려주므로 영상 게시에는 쓰지 않는다. 이미지는 `media_type=IMAGE&image_url=`, 영상은 `media_type=VIDEO&video_url=`, 캐러셀은 항목마다 `is_carousel_item=true` 컨테이너를 만든 뒤 `media_type=CAROUSEL&children=`로 묶는다. 영상 컨테이너는 status가 FINISHED가 된 뒤 publish한다.
+Threads API에 넘길 공개 URL은 `https://cdn.jsdelivr.net/gh/jeremy-merchant/ai-instagram-models@4347919/mio_threads_202612/<파일 경로>` 형식을 쓴다. jsDelivr는 영상을 video/mp4로 내려준다. raw.githubusercontent.com 주소는 영상을 application/octet-stream으로 내려주므로 영상 게시에는 쓰지 않는다. 이미지는 `media_type=IMAGE&image_url=`, 영상은 `media_type=VIDEO&video_url=`, 캐러셀은 항목마다 `is_carousel_item=true` 컨테이너를 만든 뒤 `media_type=CAROUSEL&children=`로 묶는다. 영상 컨테이너는 status가 FINISHED가 된 뒤 publish한다.
 
 ## 5. 미디어 캘린더 (KST)
 
