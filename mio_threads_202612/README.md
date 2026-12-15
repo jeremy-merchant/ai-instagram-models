@@ -43,11 +43,11 @@
 ### 그대로 유지하는 운영 규칙
 - 내 게시글 답글은 전부 응대하고, 일본어 답글에는 일본어로 답한다. AI 의심 댓글은 숨긴다.
 - 다른 계정에 먼저 좋아요·댓글·팔로우하지 않는다.
-- AI 캐릭터 고지와 플랫폼 AI 라벨 정책은 기존 허브 원칙대로 지킨다. 영상은 Gemini 표시(✦)가 없는 버전(videos_clean)을 쓴다. AI 생성 사실과 AI 콘텐츠 라벨은 그대로 유지한다.
+- AI 캐릭터 고지와 플랫폼 AI 라벨 정책은 기존 허브 원칙대로 지킨다. 영상은 Gemini 영상의 아래쪽을 잘라 표시(✦)를 뺀 버전(videos_cropped)을 쓴다. 보이지 않는 SynthID 워터마크는 그대로 남아 있다. AI 생성 사실과 AI 콘텐츠 라벨은 그대로 유지한다.
 
 ## 4. 미디어 에셋
 
-이미지는 세로 JPEG(941×1672 또는 1122×1402)다. 영상은 사진에서 만든 1080×1920 MP4 9~10초(H.264, 30fps)로, 표시나 워터마크가 전혀 없다. 레퍼런스 기반 컷(21~28)은 남의 사진을 합성하지 않고 구도·포즈·착장 종류만 참고해 새로 만들었다.
+이미지는 세로 JPEG(941×1672 또는 1122×1402)다. 영상은 Gemini 원본에서 멈춘 프레임만 RIFE로 바꾸고 2배 보간한 48fps 영상의 아래 160px(원본 기준)을 잘라내 1080×1920으로 맞춘 10초 MP4다. 하단을 잘라 V4는 무릎 아래, V8은 신발이 화면 밖으로 나간다. 사진에서 만든 줌인 영상(videos_clean)은 예비로 둔다. 레퍼런스 기반 컷(21~28)은 남의 사진을 합성하지 않고 구도·포즈·착장 종류만 참고해 새로 만들었다.
 
 | ID | 파일 | 장면 |
 | --- | --- | --- |
@@ -76,16 +76,16 @@
 | I26 | images/26_snow_app_filter_selfie.jpg | 셀카 앱 토끼 필터 셀카 (osaka_mimi_ 참고) |
 | I27 | images/27_arcade_plush.jpg | 오락실 인형뽑기 곰 인형 (osaka_mimi_ 참고) |
 | I28 | images/28_santa_costume_mirror.jpg | 산타 원피스+루돌프 머리띠 거울 셀카 (looloorw5 참고) |
-| V1 | videos_clean/c1_bungeoppang.mp4 | 붕어빵 들고 한 컷 (사진 I01에서 만든 줌인) |
-| V2 | videos_clean/c2_snow_selfie.mp4 | 눈 맞으며 목도리 셀카 (사진 I09에서 만든 줌인) |
-| V3 | videos_clean/c3_kimchijeon.mp4 | 김치전 팬 클로즈업 (사진 I03에서 만든 줌인) |
-| V4 | videos_clean/c4_xmas_mirror.mp4 | 빨간 오프숄더 거울 착장 (사진 I06에서 만든 줌인) |
-| V7 | videos_clean/c5_santa_mirror.mp4 | 산타 원피스 거울 앞 (사진 I28에서 만든 줌인) |
-| V8 | videos_clean/c6_gym_mirror.mp4 | 헬스장 거울 앞 (사진 I15에서 만든 줌인) |
+| V1 | videos_cropped/v1_bungeoppang_bite.mp4 | 붕어빵 한 입 |
+| V2 | videos_cropped/v2_snow_selfie.mp4 | 눈 맞으며 목도리 셀카 |
+| V3 | videos_cropped/v3_kimchijeon_flip.mp4 | 김치전 뒤집기 |
+| V4 | videos_cropped/v4_xmas_mirror_turn.mp4 | 빨간 오프숄더 거울 영상 |
+| V7 | videos_cropped/v7_santa_mirror_bounce.mp4 | 산타 원피스 거울 앞 살짝 점프 |
+| V8 | videos_cropped/v8_gym_mirror_water.mp4 | 헬스장 거울 앞 물 마시기 |
 
 기모노(V5)와 블랙 니트 원피스(V6) 영상은 Gemini가 실존 인물 관련 정책으로 생성을 거절해 만들지 못했다. 해당 날짜는 사진 I14, I19로 올린다.
 
-Threads API에 넘길 공개 URL은 `https://cdn.jsdelivr.net/gh/jeremy-merchant/ai-instagram-models@075ea88/mio_threads_202612/<파일 경로>` 형식을 쓴다. jsDelivr는 영상을 video/mp4로 내려준다. raw.githubusercontent.com 주소는 영상을 application/octet-stream으로 내려주므로 영상 게시에는 쓰지 않는다. 이미지는 `media_type=IMAGE&image_url=`, 영상은 `media_type=VIDEO&video_url=`, 캐러셀은 항목마다 `is_carousel_item=true` 컨테이너를 만든 뒤 `media_type=CAROUSEL&children=`로 묶는다. 영상 컨테이너는 status가 FINISHED가 된 뒤 publish한다.
+Threads API에 넘길 공개 URL은 `https://cdn.jsdelivr.net/gh/jeremy-merchant/ai-instagram-models@4cdc4ff/mio_threads_202612/<파일 경로>` 형식을 쓴다. jsDelivr는 영상을 video/mp4로 내려준다. raw.githubusercontent.com 주소는 영상을 application/octet-stream으로 내려주므로 영상 게시에는 쓰지 않는다. 이미지는 `media_type=IMAGE&image_url=`, 영상은 `media_type=VIDEO&video_url=`, 캐러셀은 항목마다 `is_carousel_item=true` 컨테이너를 만든 뒤 `media_type=CAROUSEL&children=`로 묶는다. 영상 컨테이너는 status가 FINISHED가 된 뒤 publish한다.
 
 ## 5. 미디어 캘린더 (KST)
 
