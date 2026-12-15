@@ -43,11 +43,11 @@
 ### 그대로 유지하는 운영 규칙
 - 내 게시글 답글은 전부 응대하고, 일본어 답글에는 일본어로 답한다. AI 의심 댓글은 숨긴다.
 - 다른 계정에 먼저 좋아요·댓글·팔로우하지 않는다.
-- AI 캐릭터 고지와 플랫폼 AI 라벨 정책은 기존 허브 원칙대로 지킨다. 영상 오른쪽 아래 Gemini 표시(✦)는 지우거나 잘라내지 않았다.
+- AI 캐릭터 고지와 플랫폼 AI 라벨 정책은 기존 허브 원칙대로 지킨다. 영상은 Gemini 표시(✦)가 없는 버전(videos_clean)을 쓴다. AI 생성 사실과 AI 콘텐츠 라벨은 그대로 유지한다.
 
 ## 4. 미디어 에셋
 
-이미지는 세로 JPEG(941×1672 또는 1122×1402), 영상은 720×1280 MP4 10초(H.264/AAC, 48fps)다. 영상은 Gemini 원본(24fps)에서 거의 안 움직이는 프레임만 RIFE v4.6 중간 프레임으로 바꾸고 전체를 2배 보간해 끊김을 줄였다(@aiastraxx가 공유한 디프리징 방식을 맥에서 rife-ncnn-vulkan과 FFmpeg로 재현). 오른쪽 아래 Gemini 표시는 그대로 두었다. 레퍼런스 기반 컷(21~28)은 남의 사진을 합성하지 않고 구도·포즈·착장 종류만 참고해 새로 만들었다.
+이미지는 세로 JPEG(941×1672 또는 1122×1402)다. 영상은 사진에서 만든 1080×1920 MP4 9~10초(H.264, 30fps)로, 표시나 워터마크가 전혀 없다. 레퍼런스 기반 컷(21~28)은 남의 사진을 합성하지 않고 구도·포즈·착장 종류만 참고해 새로 만들었다.
 
 | ID | 파일 | 장면 |
 | --- | --- | --- |
@@ -76,12 +76,12 @@
 | I26 | images/26_snow_app_filter_selfie.jpg | 셀카 앱 토끼 필터 셀카 (osaka_mimi_ 참고) |
 | I27 | images/27_arcade_plush.jpg | 오락실 인형뽑기 곰 인형 (osaka_mimi_ 참고) |
 | I28 | images/28_santa_costume_mirror.jpg | 산타 원피스+루돌프 머리띠 거울 셀카 (looloorw5 참고) |
-| V1 | videos/v1_bungeoppang_bite.mp4 | 붕어빵 한 입 |
-| V2 | videos/v2_snow_selfie.mp4 | 눈 맞으며 목도리 셀카 |
-| V3 | videos/v3_kimchijeon_flip.mp4 | 김치전 뒤집기 |
-| V4 | videos/v4_xmas_mirror_turn.mp4 | 빨간 오프숄더 거울 영상 |
-| V7 | videos/v7_santa_mirror_bounce.mp4 | 산타 원피스 거울 앞 살짝 점프 |
-| V8 | videos/v8_gym_mirror_water.mp4 | 헬스장 거울 앞 물 마시기 |
+| V1 | videos_clean/c1_bungeoppang.mp4 | 붕어빵 들고 한 컷 (사진 I01에서 만든 줌인) |
+| V2 | videos_clean/c2_snow_selfie.mp4 | 눈 맞으며 목도리 셀카 (사진 I09에서 만든 줌인) |
+| V3 | videos_clean/c3_kimchijeon.mp4 | 김치전 팬 클로즈업 (사진 I03에서 만든 줌인) |
+| V4 | videos_clean/c4_xmas_mirror.mp4 | 빨간 오프숄더 거울 착장 (사진 I06에서 만든 줌인) |
+| V7 | videos_clean/c5_santa_mirror.mp4 | 산타 원피스 거울 앞 (사진 I28에서 만든 줌인) |
+| V8 | videos_clean/c6_gym_mirror.mp4 | 헬스장 거울 앞 (사진 I15에서 만든 줌인) |
 
 기모노(V5)와 블랙 니트 원피스(V6) 영상은 Gemini가 실존 인물 관련 정책으로 생성을 거절해 만들지 못했다. 해당 날짜는 사진 I14, I19로 올린다.
 
